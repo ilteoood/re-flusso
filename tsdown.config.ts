@@ -1,10 +1,7 @@
-import { globSync } from 'glob';
 import { defineConfig } from 'tsdown';
 
-const tsFiles = globSync('./src/**/*.ts', { posix: true });
-
 export default defineConfig({
-    entry: tsFiles,
+    entry: './src/**/*.ts',
     format: ['cjs', 'esm'],
     clean: true,
     dts: { tsconfig: './tsconfig.dts.json' },
