@@ -20,3 +20,21 @@ jobs:
       - run: pnpm lint
       - run: pnpm test
       - run: pnpm build
+
+  automerge:
+    needs:
+      - test
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+      contents: write
+    steps:
+      - name: Merge Dependabot pull request
+        uses: fastify/github-action-merge-dependabot@v3
+        with:
+          github-token: ${{ secrets.AUTO_MERGE_TOKEN }}
+          target: minor
+          merge-method: merge
