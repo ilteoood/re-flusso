@@ -988,8 +988,8 @@ packages:
   secure-json-parse@2.7.0:
     resolution: {integrity: sha512-6aU+Rwsezw7VR8/nyvKTx8QpWH9FrcYiXXlqC4z5d5XQBDRqtbfsRjnwGyqbi3gddNtWHuEk9OANUotL26qKUw==}
 
-  semver@7.8.1:
-    resolution: {integrity: sha512-rkVq3IXh+4FDGch+KwzX3aV9W3kO54GyEgpvBzSyctDA6Xtd7RJQV1xmXbeQp5v7+VzLOfVqiutSE6GICgPFvg==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1660,7 +1660,7 @@ snapshots:
       proxy-addr: 2.0.8
       rfdc: 1.4.1
       secure-json-parse: 2.7.0
-      semver: 7.8.1
+      semver: 7.8.6
       toad-cache: 3.7.1
 
   fastq@1.20.1:
@@ -1881,7 +1881,7 @@ snapshots:
 
   secure-json-parse@2.7.0: {}
 
-  semver@7.8.1: {}
+  semver@7.8.6: {}
 
   set-cookie-parser@2.7.2: {}
 
